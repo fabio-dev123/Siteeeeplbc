@@ -1,0 +1,164 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+p{
+    font-size: 18px;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header{
+    background-color: rgb(255, 158, 2);
+    color: white;
+    padding: 20px;
+    text-align: left;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:right;
+    gap: 35px;
+    margin-top:30px;
+    
+}
+
+nav a{
+    color: rgb(255, 158, 2);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 13px;
+    transition: all 0.4s ease;
+    font-size: 20px;
+}
+
+nav a:hover{
+    text-decoration: underline;
+    color:rgb(1, 145, 56);
+    background-color:rgb(255, 255,255, 0.2);
+    border-radius: 8px;
+}
+
+.ep-container{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.ep{
+    width: 1000px;
+    border-radius: 10px;
+}
+
+.ep:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.palavras{
+    gap:px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logoep{
+    width: 160px;
+    gap: 30px;
+}
+
+#Sobre{
+    text-align: center;
+}
+
+#Cursos{
+    text-align: center;
+}
+
+.curso{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.curso article{
+    background-color: rgb(1, 145, 56);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.adm :hover, .dds :hover, .edf :hover, .masso :hover{
+    padding: 20px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.curso article:hover{
+    transform: translateY(-2px);
+}
+
+#Eventos{
+    max-width: 1200px;
+    margin: 40px auto;
+    text-align: center;
+    background-color: rgb(1, 145, 56);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#Eventos img{
+    width: 1000px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+#Eventos img:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.Contato{
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+    background-color: rgb(255, 158, 2);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.Contato:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer{
+    background-color: rgb(1, 145, 56);
+    color:white;
+    text-align: center;
+    padding: 2px;
+}
+
+.logo2{
+    background-image: url(logo2.png);
+    background-repeat: no-repeat;
+    z-index: -1;
+    background-size: 11000px;
+    background-position: center;
+    background-position: -4000px;
+}
